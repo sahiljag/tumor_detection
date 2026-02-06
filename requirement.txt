@@ -1,0 +1,11 @@
+tensorflow==2.10.1
+keras==2.10.0
+numpy==1.23.5
+pandas
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+scikit-image
+ipykernel
+plotly
